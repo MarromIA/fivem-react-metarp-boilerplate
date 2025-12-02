@@ -1,12 +1,7 @@
 # 🎮 FiveM React NUI Boilerplate - Memoria Compartida
-
-**Proyecto:** Meta Roleplay - Frontend UI  
-**Stack:** React 19 + TypeScript + SCSS + Vite + Zustand + Lua  
-**Última actualización:** Diciembre 02, 2025
-
 ---
 
-## 📋 RESUMEN EJECUTIVO
+## 📋 RESUMEN
 
 Este es un **boilerplate completo y funcional** para desarrollar interfaces NUI en FiveM usando React moderno. La arquitectura está diseñada para ser **escalable, mantenible y profesional**.
 
