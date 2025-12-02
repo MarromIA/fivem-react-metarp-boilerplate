@@ -1,0 +1,68 @@
+// src/components/Features/Inventory/Inventory.module.scss
+@import '@/styles/variables';
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.inventory {
+  background-color: $color-background;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 600px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba($color-primary, 0.3);
+
+  h2 {
+    margin: 0 0 1.5rem 0;
+    color: $color-primary;
+    text-align: center;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+// Agregar al final de Inventory.module.scss
+.item {
+  background-color: rgba($color-primary, 0.1);
+  border: 1px solid rgba($color-primary, 0.3);
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.25s;
+
+  &:hover {
+    background-color: rgba($color-primary, 0.2);
+    transform: translateY(-2px);
+  }
+}
+
+.image {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.name {
+  font-size: 0.875rem;
+  color: $color-text;
+  margin-bottom: 0.25rem;
+}
+
+.quantity {
+  font-size: 0.75rem;
+  color: rgba($color-text, 0.6);
+}

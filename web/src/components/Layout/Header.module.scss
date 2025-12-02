@@ -1,0 +1,14 @@
+// src/components/Layout/Header.module.scss
+@import '@/styles/variables';
+
+.header {
+  padding: 1rem;
+  background-color: rgba($color-primary, 0.1);
+  border-bottom: 1px solid rgba($color-primary, 0.3);
+
+  h1 {
+    margin: 0;
+    color: $color-primary;
+    font-size: 1.5rem;
+  }
+}
