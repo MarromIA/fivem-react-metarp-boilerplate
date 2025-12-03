@@ -363,22 +363,6 @@ Antes de empezar a desarrollar:
 
 ---
 
-## 📞 CONTACTO Y AYUDA
-
-Para cualquier duda sobre el boilerplate:
-1. Revisar esta guía
-2. Revisar código existente como referencia
-3. Consultar con el equipo lead
-4. Abrir issue en el repo
-
----
-
-**Última revisión:** Diciembre 02, 2025  
-**Responsable:** Tu Nombre  
-**Estado:** ✅ Listo para producción
-
----
-
 ## 🔄 ACTUALIZACIONES PENDIENTES
 
 - [ ] Documentar fase de notificaciones
